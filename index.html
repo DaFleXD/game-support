@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<!--
+  Сайт службы поддержки для мобильной игры.
+  Автор: ChatGPT (ассистент).
+  Дата создания: 22 ноября 2025 года.
+  Этот файл содержит главную страницу службы поддержки. 
+  Используется сервис formsubmit.co для отправки данных формы на указанный email без необходимости
+  настройки серверной части. Все сообщения будут автоматически перенаправлены на ash.c.gamedev@gmail.com.
+-->
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Служба поддержки игры</title>
+  <!-- Подключение Google шрифтов для улучшения типографики -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Герой-секция с фоновым изображением -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>Служба поддержки</h1>
+      <p>Мы готовы помочь вам в игре</p>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="container">
+    <section class="contact">
+      <h2>Свяжитесь с нами</h2>
+      <p>Опишите вашу проблему, и команда поддержки свяжется с вами в ближайшее время.</p>
+      <form action="https://formsubmit.co/ash.c.gamedev@gmail.com" method="POST">
+        <!-- Поля формы -->
+        <input type="text" name="Имя" placeholder="Ваше имя" required>
+        <input type="email" name="Email" placeholder="Ваш email" required>
+        <input type="text" name="Тема" placeholder="Тема сообщения" required>
+        <textarea name="Сообщение" placeholder="Сообщение" required></textarea>
+        <!-- Скрытые поля для formsubmit: тема письма и формат письма -->
+        <input type="hidden" name="_subject" value="Новый запрос службы поддержки">
+        <input type="hidden" name="_template" value="table">
+        <button type="submit">Отправить</button>
+      </form>
+      <p class="note">Все сообщения будут направлены на <strong>ash.c.gamedev@gmail.com</strong>.</p>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer>
+    <p>&copy; 2025 Ваша мобильная игра. Все права защищены.</p>
+  </footer>
+</body>
+</html>

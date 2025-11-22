@@ -1,0 +1,120 @@
+/*
+  Стили для сайта службы поддержки. 
+  Включают оформление геро-секции, формы обратной связи и подвала. 
+*/
+
+/* Базовые настройки */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Герой-секция */
+.hero {
+  position: relative;
+  background-image: url('banner.png');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px 40px;
+  border-radius: 8px;
+}
+.hero h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  margin: 0;
+}
+.hero p {
+  color: #f0f0f0;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Основной контейнер */
+.container {
+  max-width: 800px;
+  margin: -60px auto 0; /* смещаем вверх для наложения на героя */
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Секция контакта */
+.contact h2 {
+  margin-top: 0;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact form input,
+.contact form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contact form textarea {
+  resize: vertical;
+  height: 150px;
+}
+
+.contact form button {
+  padding: 12px;
+  background-color: #4B0082;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact form button:hover {
+  background-color: #5D3FD3;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Подвал */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  color: #999;
+  font-size: 0.8rem;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+  .hero {
+    height: 220px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .container {
+    margin: -40px 15px 0;
+    padding: 15px;
+  }
+}
